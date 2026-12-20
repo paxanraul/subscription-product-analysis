@@ -1,0 +1,6 @@
+route,buyers,trial_flag,pre_payment,negative_age,median_h,within_hour,under_day,week_plus,month_plus
+after_72h,12164,12164,0,2,74.29,0,0,4059,2240
+during_72h,273,273,0,0,50.89,48,97,74,43
+no_trial,6701,1,0,0,0.11,4051,4713,1425,899
+paid_first,145,145,0,0,0.38,76,91,41,23
+total,19283,12583,0,2,72.08,4175,4901,5599,3205

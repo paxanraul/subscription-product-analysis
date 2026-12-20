@@ -1,0 +1,8 @@
+outcome,attempts,accounts,dns_before,median_seconds
+ok,47276,692,1686,36.45
+unknown,5984,514,203,
+config400,4134,615,131,0.34
+config,730,209,70,2.71
+timeout,484,98,12,16.17
+worker,354,12,26,17.17
+exception,68,24,0,32.31

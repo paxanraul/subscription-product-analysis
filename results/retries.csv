@@ -1,0 +1,6 @@
+context,attempts,accounts,success,unresolved,error_400,timeouts,pct_400,pct_timeout
+after_400,3031,555,1362,399,1230,22,40.58,0.73
+after_other_error,704,156,375,23,22,3,3.13,0.43
+after_success,5292,400,4719,334,138,11,2.61,0.21
+after_timeout,286,75,16,34,17,209,5.94,73.08
+no_recent_result,49717,770,40804,5194,2727,239,5.49,0.48

@@ -1,0 +1,6 @@
+route,buyers,observed,under_hour,under_day,week_plus,q25_h,median_h,q75_h,median_active_days,median_to_first_upgrade_h
+after_72h,8190,2412,0,0,1276,83.56,190.0,619.64,2.0,90.61
+during_72h,172,46,2,10,17,25.27,119.04,284.95,1.5,79.86
+no_trial,6203,2339,457,961,905,2.16,66.97,533.92,2.0,66.97
+paid_first,114,38,6,13,12,7.95,86.95,255.26,2.0,86.95
+total,14679,4835,465,984,2210,68.83,141.6,580.33,2.0,77.04

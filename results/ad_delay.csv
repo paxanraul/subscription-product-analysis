@@ -1,0 +1,3 @@
+ad,attempts,accounts,successes,median_s,p90_s
+False,56323,770,44822,35.87,64.61
+True,2707,62,2454,42.3,67.17
